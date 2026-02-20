@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>급식 메뉴 조회</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🍱 학교 급식 메뉴 조회</h1>
+
+    <form id="meal-form">
+      <div class="form-group">
+        <label for="location">지역</label>
+        <input
+          type="text"
+          id="location"
+          placeholder="예: 경기도, 서울특별시"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="school-name">학교명</label>
+        <input
+          type="text"
+          id="school-name"
+          placeholder="예: 수원고등학교"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="date">날짜</label>
+        <input type="date" id="date" required />
+      </div>
+
+      <button type="submit" id="search-btn">조회하기</button>
+    </form>
+
+    <div id="result" class="result hidden"></div>
+  </div>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>
